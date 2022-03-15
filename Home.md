@@ -1,3 +1,9 @@
-Welcome to the leveldesign wiki!
+Welcome to the leveldesign page 👍 
+
+Documentation page : 
 
 https://docs.google.com/document/d/1knbuD7sPb0jDneBgziHoX0GML6oNoQ_-jghx3SSLFIU/edit#heading=h.5m0y01h3gfre
+
+The Brief : 
+
+https://docs.google.com/document/d/10CrZZQGoSjlLFpnptPYiRVVbzGpIaB2co7TNDBA758c/edit#
