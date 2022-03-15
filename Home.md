@@ -1,4 +1,4 @@
-Welcome to the leveldesign page 👍 
+Welcome to the level design page 👍 
 
 Documentation page : 
 
@@ -7,3 +7,4 @@ https://docs.google.com/document/d/1knbuD7sPb0jDneBgziHoX0GML6oNoQ_-jghx3SSLFIU/
 The Brief : 
 
 https://docs.google.com/document/d/10CrZZQGoSjlLFpnptPYiRVVbzGpIaB2co7TNDBA758c/edit#
+
