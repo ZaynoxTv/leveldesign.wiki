@@ -8,3 +8,7 @@ The Brief :
 
 https://docs.google.com/document/d/10CrZZQGoSjlLFpnptPYiRVVbzGpIaB2co7TNDBA758c/edit#
 
+Discord channel : 
+
+https://discord.com/channels/875325359028047874/943841807127687179
+
